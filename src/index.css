@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-srios-darkred via-srios-red to-srios-lightred min-h-screen text-white font-sans m-0;
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* Glassmorphism Card */
+  .glass-card {
+    @apply bg-srios-maroon/70 backdrop-blur-md border border-white/10 shadow-lg rounded-2xl;
+  }
+  
+  /* Buttons */
+  .btn-primary {
+    @apply bg-srios-darkred hover:bg-srios-maroon text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-white/30;
+  }
+
+  .btn-secondary {
+    @apply bg-white/10 hover:bg-white/20 text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 shadow-md focus:outline-none focus:ring-2 focus:ring-white/30;
+  }
+
+  /* Input fields */
+  .input-field {
+    @apply w-full bg-srios-maroon/50 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-srios-lightred/70 transition-all;
+  }
+}
